@@ -1,4 +1,4 @@
 def connexion():
-    print("Bienvenue dans notre application DevOps")
+    print("Bienvenue dans la version principale")
 
 connexion()
