@@ -1,4 +1,6 @@
 def connexion():
-    print("Bienvenue dans notre application DevOps")
+    print("Connexion utilisateur")
+    username = input("Nom utilisateur : ")
+    print("Bienvenue", username)
 
 connexion()
